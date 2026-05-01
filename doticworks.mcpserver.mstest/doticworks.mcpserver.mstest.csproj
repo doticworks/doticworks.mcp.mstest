@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -31,16 +31,15 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Include="favicon0.ico" />
+    <None Remove=".gitignore" />
+    <None Remove="cline_map_template.md" />
+    <None Remove="favicon0.ico" />
   </ItemGroup>
 
   <!-- Include additional files for browsing the MCP server. -->
-  <ItemGroup>
-    <None Include="README.md" Pack="true" PackagePath="/" />
-  </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.7" />
     <PackageReference Include="ModelContextProtocol" Version="1.2.0" />
   </ItemGroup>
 

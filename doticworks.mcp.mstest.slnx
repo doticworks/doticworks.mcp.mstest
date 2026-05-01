@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="doticworks.mcp.mstest.csproj" />
+  <Project Path="doticworks.mcpserver.mstest/doticworks.mcpserver.mstest.csproj" />
+  <Project Path="testee/testee.csproj" Id="c1571121-78de-4642-aec5-32eec97c0b52" />
+  <Project Path="tester/tester.csproj" Id="bb627404-0a1e-428f-a4c8-37644d3b3328" />
 </Solution>
